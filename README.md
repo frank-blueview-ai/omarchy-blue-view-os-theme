@@ -24,6 +24,8 @@ cd Blue-View-Window-Theme-Omarchy
 
 The plugin installer downloads and builds Hyprland title-bar and window-snapping plugins, adds user-level configuration, and installs the Blue View shell plugins. Review its [README](https://github.com/frank-blueview-ai/Blue-View-Window-Theme-Omarchy#readme) before installing. Afterward, click the Blue View icon in the bar for screensaver, clock, location, window appearance, and taskbar settings. Use the title-bar opacity button to adjust an individual window.
 
+The desktop package now includes a **taskbar layout lock**. A fixed padlock at the start of the bar prevents accidental dragging or removal of workspace numbers and other widgets. Click it to unlock rearranging, then click again to lock. The setting persists across restarts, and installation restores missing workspace numbers while preserving the existing layout. This behavior is provided by the desktop package, not by the appearance-only theme.
+
 The [Blue View Omarchy fork](https://github.com/frank-blueview-ai/omarchy/tree/quattro/contrib/blue-view) also includes an optional copy of this desktop integration.
 
 ## License
